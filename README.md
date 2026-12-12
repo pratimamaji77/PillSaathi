@@ -45,3 +45,20 @@ B.Tech – Information Technology
 
 ## 📌 Project Purpose
 Developed as an academic project to explore frontend web development and practical healthcare-related applications.
+
+## 📸 Project Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### My Medicines
+![My Medicines](screenshots/medicines.png)
+
+### Daily Schedule
+![Daily Schedule](screenshots/schedule.png)
+
+### History & Reports
+![History](screenshots/history.png)
+
+### My Profile
+![Profile](screenshots/profile.png)
